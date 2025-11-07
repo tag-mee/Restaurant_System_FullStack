@@ -1,0 +1,27 @@
+:root {
+  --white: #fff
+}
+
+* {
+  padding: 0px 0px;
+  margin: 0px 0px;
+  font-family: Segoe UI;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+}
+
+li {
+  list-style: none
+}
+
+.icon {
+  font-size: 1.4rem;
+
+}
+
+button {
+  border: 0;
+}

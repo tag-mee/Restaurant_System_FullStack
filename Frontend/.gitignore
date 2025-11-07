@@ -1,0 +1,29 @@
+# Node.js dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Build files and generated directories
+dist/
+build/
+coverage/
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Temporary and cache files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Any other local development files you want to ignore
+# For example, if you have a specific local database file:
+# db.sqlite
