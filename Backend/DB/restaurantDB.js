@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
-import seedMenu from "../seed/seedMenu.js";
-import seedChefs from "../seed/seedChef.js";
+import seedMenu from "../Seed/seedMenu.js";
+import seedChefs from "../Seed/seedChef.js";
 
 const connectDB = async () => {
   mongoose
